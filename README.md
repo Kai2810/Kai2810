@@ -139,8 +139,8 @@ I'm a **Principal Engineer** and **Software Architect** with **10+ years** of ex
 
 | Degree | Institution | Year | Achievement |
 |--------|------------|------|-------------|
-| **B.Tech** in Information Technology | College of Engineering, Pune (COEP) | 2012 – 2015 | First Class — 7.0 CGPA |
-| **Diploma** in Information Technology | Government Polytechnic, Nashik | 2009 – 2012 | Distinction — 92.69% |
+| **B.Tech** in Information Technology | College of Engineering, Pune (COEP) | 2012 – 2015 |
+| **Diploma** in Information Technology | Government Polytechnic, Nashik | 2009 – 2012 |
 
 ---
 
